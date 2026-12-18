@@ -1,0 +1,2 @@
+*.fbxhdr filter=lfs diff=lfs merge=lfs -text
+*.hdr filter=lfs diff=lfs merge=lfs -text

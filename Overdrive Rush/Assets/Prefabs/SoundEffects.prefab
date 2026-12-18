@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &276709021150726120
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7689589186300140866}
+  - component: {fileID: 1584596279848530491}
+  m_Layer: 0
+  m_Name: SoundEffects
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7689589186300140866
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 276709021150726120}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 540.4071, y: 0.00001, z: 676.9896}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1584596279848530491
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 276709021150726120}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf1e3911c663c974dbb46a9467963db0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SoundEffects
+  raceStart: {fileID: 8300000, guid: 8bfe0ea20677af6489b71f7ee6100329, type: 3}
+  checkpoint: {fileID: 8300000, guid: 4f833b237f2e32243b6d412ab738a76c, type: 3}
+  lap: {fileID: 8300000, guid: 175be6da5a02c2d4d8a9a10a9b7c2611, type: 3}
+  finish: {fileID: 0}
+  speedPad: {fileID: 8300000, guid: 966a0a5adf4432f43b52be8981167387, type: 3}
+  bonusPickup: {fileID: 8300000, guid: 6cec09deb28a14a44be310467dba13ec, type: 3}
+  teleport: {fileID: 8300000, guid: 6dc22e2a2a6d4554eaafe82ffc9819c6, type: 3}
+  nitro: {fileID: 8300000, guid: 8767b6847815f0d40ac3f2e92eb6addf, type: 3}
+  crash: {fileID: 8300000, guid: 4ebd5af70845f804ea688b2ad28e1f73, type: 3}
+  uiClick: {fileID: 8300000, guid: 5b76de87d3b8700468192489a147669a, type: 3}
+  volume: 0.8
+  clickOnAllButtons: 1

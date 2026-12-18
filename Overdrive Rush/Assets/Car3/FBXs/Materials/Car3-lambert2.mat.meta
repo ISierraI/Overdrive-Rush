@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 252e4fa71fee53940bdcb527567a7d2e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 2199
+  packageName: Modern Sports Car 3
+  packageVersion: 1.0
+  assetPath: Assets/Car3/FBXs/Materials/Car3-lambert2.mat
+  uploadId: 25668
